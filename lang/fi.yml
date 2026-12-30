@@ -6,6 +6,4 @@ fi:
     Loading: 'Ladataan sisältöä...'
     PLURALNAME: Pohjasivut
     SINGULARNAME: 'I Frame sivu'
-    VALIDATION:
-      BANNEDURLSCHEME: 'Tämä URL-skeema ei ole sallittu.'
     VALIDATION_BANNEDURLSCHEME: 'Tämä URL-skeema ei ole sallittu.'
